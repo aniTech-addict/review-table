@@ -1,0 +1,14 @@
+{
+  "tabWidth": 4,
+  "useTabs": true,
+  "singleQuote": true,
+  "endOfLine": "auto",
+  "printWidth": 120,
+  "trailingComma": "all",
+  "semi": true,
+  "ignorePatterns": [
+    "node_modules",
+    "dist",
+    "public"
+  ]
+}
